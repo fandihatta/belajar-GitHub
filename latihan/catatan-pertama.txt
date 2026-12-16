@@ -1,0 +1,11 @@
+CATATAN PERTAMA SAYA DI GITHUB
+
+Hari ini saya belajar membuat repository.
+
+Saya sudah memahami:
+
+1. Fungsi repository.
+2. Cara membuat README.
+3. Cara menyimpan perubahan menggunakan commit.
+
+Pembelajaran berikutnya adalah memahami Git dan pengelolaan versi.
